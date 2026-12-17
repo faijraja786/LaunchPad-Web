@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f7f9ff">
+<meta name="description" content="Launch Pad Web creates colorful, modern websites, web apps and AI-powered digital experiences.">
+<title>Launch Pad Web — Ideas Take Flight</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#18213f;--muted:#687391;--blue:#526dff;--cyan:#31c9d7;--pink:#f26ab8;--orange:#ff9b54;--yellow:#ffd45f;--purple:#9a70f5;--green:#5bc99b;--paper:#f7f9ff;--white:#fff;--line:#e9edfa;--shadow:0 18px 55px rgba(49,66,130,.11)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif;line-height:1.6;overflow-x:hidden}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}.wrap{width:min(1160px,calc(100% - 42px));margin:auto}
+.topstrip{background:linear-gradient(90deg,#536dff,#9a70f5,#ef70b8);color:white;text-align:center;padding:8px 15px;font-size:12px;font-weight:700;letter-spacing:.3px}
+header{position:sticky;top:0;z-index:30;background:#ffffffdf;backdrop-filter:blur(18px);border-bottom:1px solid #e9edfa}.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;font:800 21px Outfit,sans-serif;letter-spacing:-.5px}.logo{width:41px;height:41px;border-radius:14px;background:linear-gradient(135deg,#35d3d0,#5874ff 55%,#b46df0);display:grid;place-items:center;color:white;font-weight:800;box-shadow:0 8px 20px #6178ed44}.links{display:flex;align-items:center;gap:28px;color:#596481;font-size:14px;font-weight:700}.links a:hover{color:var(--blue)}.navbtn,.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:13px;padding:13px 20px;font-weight:800;cursor:pointer;transition:.22s}.navbtn,.primary{background:linear-gradient(110deg,#526dff,#9b70f5);color:white;box-shadow:0 10px 22px #6578e533}.btn:hover,.navbtn:hover{transform:translateY(-3px);box-shadow:0 14px 28px #526dff33}.secondary{background:white;color:var(--ink);border:1px solid var(--line);box-shadow:0 6px 18px #3344770b}.menu{display:none;border:1px solid var(--line);background:white;color:var(--ink);border-radius:11px;padding:8px 12px;font-size:20px}
+.hero{position:relative;padding:82px 0 76px;display:grid;grid-template-columns:1.03fr .97fr;gap:40px;align-items:center}.hero:before{content:"";position:absolute;width:390px;height:390px;border-radius:50%;background:#dffaff;filter:blur(5px);z-index:-1;top:10px;right:-140px}.pill{display:inline-flex;align-items:center;gap:9px;padding:8px 14px;border-radius:30px;background:#e9fafa;color:#168f9c;font-size:12px;font-weight:800;letter-spacing:.8px;text-transform:uppercase}.spark{color:#ff9d43;font-size:17px}h1,h2,h3{font-family:Outfit,sans-serif;line-height:1.12;letter-spacing:-.8px}h1{font-size:clamp(44px,6vw,72px);margin:22px 0 17px;font-weight:800}h1 .gradient{background:linear-gradient(95deg,#526dff 5%,#a16fe9 48%,#f16db1 85%);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{font-size:18px;color:var(--muted);max-width:560px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin:29px 0 20px}.proof{display:flex;align-items:center;gap:10px;color:#79839e;font-size:13px}.proof b{color:#263456}.proofdot{width:9px;height:9px;border-radius:50%;background:#53c99b;box-shadow:0 0 0 4px #53c99b22}
+.art{min-height:440px;position:relative;display:grid;place-items:center}.artblob{position:absolute;width:345px;height:345px;border-radius:42% 58% 58% 42%;background:linear-gradient(135deg,#b7f3f0,#d2d8ff 53%,#ffd4ec);transform:rotate(-14deg);filter:drop-shadow(0 20px 35px #7d8fe622)}.browser{position:relative;width:min(100%,430px);background:#fff;border-radius:22px;padding:14px;box-shadow:0 28px 65px #5365a52a;transform:rotate(2deg);border:1px solid #ffffff}.browserbar{height:27px;display:flex;align-items:center;gap:5px;padding:0 5px 10px}.browserbar i{width:8px;height:8px;border-radius:50%;background:#ff8f8f}.browserbar i:nth-child(2){background:#ffd166}.browserbar i:nth-child(3){background:#62d7ad}.browserbar span{margin-left:auto;font-size:10px;color:#9aa4bf}.preview{border-radius:15px;overflow:hidden;background:#f4f5ff;padding:20px}.previewnav{display:flex;justify-content:space-between;align-items:center;font:800 12px Outfit;color:#28345a}.previewlogo{display:flex;gap:6px;align-items:center}.tinylogo{width:17px;height:17px;border-radius:6px;background:linear-gradient(135deg,#35d3d0,#6375ff)}.previewhero{margin-top:16px;border-radius:13px;padding:20px;background:linear-gradient(120deg,#536dff,#9b70f5 60%,#e97bb8);color:white;min-height:150px;position:relative;overflow:hidden}.previewhero:after{content:"✦";position:absolute;right:23px;top:18px;font-size:75px;color:#ffffff55}.previewhero small{font-size:9px;letter-spacing:1px}.previewhero h3{font-size:24px;margin:9px 0}.previewhero p{font-size:10px;opacity:.85}.previewcards{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:11px}.previewcards i{height:58px;border-radius:9px;background:linear-gradient(145deg,#c5f5f1,#e6e9ff);position:relative}.previewcards i:nth-child(2){background:linear-gradient(145deg,#ffe3b9,#ffd9ec)}.previewcards i:nth-child(3){background:linear-gradient(145deg,#d9d1ff,#d2f4e8)}.float{position:absolute;padding:12px 15px;background:white;border-radius:15px;box-shadow:var(--shadow);font-size:12px;font-weight:800}.float.one{right:-3px;top:48px;color:#7255d9}.float.two{left:-6px;bottom:52px;color:#159d9b}.float b{font-size:18px;margin-right:5px}
+section{padding:76px 0}.sectionhead{text-align:center;max-width:700px;margin:0 auto 40px}.kicker{font-size:12px;text-transform:uppercase;letter-spacing:1.8px;font-weight:800;color:#6378e9}.sectionhead h2{font-size:clamp(32px,4vw,47px);margin:11px 0}.sectionhead p{color:var(--muted);margin:0}.services{background:white;border-top:1px solid #edf0fb;border-bottom:1px solid #edf0fb}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{padding:25px;border-radius:20px;border:1px solid #edf0fa;background:#fff;box-shadow:0 8px 26px #40518b0a;transition:.25s}.service:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#dce2ff}.ico{width:52px;height:52px;border-radius:17px;display:grid;place-items:center;font-size:24px;margin-bottom:18px}.c1{background:#e4fafa;color:#159d9b}.c2{background:#eeeaff;color:#7959dc}.c3{background:#ffebf5;color:#e25b9f}.c4{background:#fff1df;color:#e88a37}.c5{background:#e8efff;color:#5270e8}.c6{background:#e4f8ec;color:#36a878}.service h3{font-size:20px;margin:0 0 9px}.service p{color:var(--muted);font-size:14px;margin:0}
+.workgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}.project{background:white;border-radius:21px;overflow:hidden;border:1px solid #e9edfa;box-shadow:0 9px 28px #40518b0a}.projectvisual{height:210px;display:grid;place-items:center;position:relative;overflow:hidden}.v1{background:linear-gradient(135deg,#a7f0ed,#b8c5ff)}.v2{background:linear-gradient(135deg,#ffe0b7,#ffcce5)}.v3{background:linear-gradient(135deg,#d6ccff,#b9eee2)}.window{width:74%;height:128px;background:#fff;border-radius:13px;padding:12px;box-shadow:0 15px 35px #34447b30;transform:rotate(-4deg)}.wline{height:8px;width:48%;border-radius:9px;background:#6176f5;margin:5px 0 12px}.wtiles{display:flex;gap:8px}.wtiles i{height:62px;flex:1;border-radius:8px;background:linear-gradient(135deg,#5bd3cc,#7484ff)}.wtiles i:nth-child(2){background:linear-gradient(135deg,#f6a3cf,#ffca7d)}.wtiles i:nth-child(3){background:linear-gradient(135deg,#bba1fa,#8edfc9)}.projectbody{padding:21px}.projectbody h3{margin:0 0 7px}.projectbody p{margin:0;color:var(--muted);font-size:14px}.tag{display:inline-block;margin:14px 5px 0 0;padding:5px 10px;border-radius:20px;background:#f0f2ff;color:#5b68bd;font-size:11px;font-weight:700}
+.process{background:linear-gradient(120deg,#f0f4ff,#f4faff 48%,#fff0f8)}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{padding:22px;background:#ffffffd9;border:1px solid #fff;border-radius:18px;box-shadow:0 8px 22px #5365a50b}.num{font:800 28px Outfit;color:#6378f0;margin-bottom:14px}.step h3{font-size:18px;margin:0 0 8px}.step p{font-size:13px;color:var(--muted);margin:0}
+.cta{padding:47px;border-radius:27px;background:linear-gradient(110deg,#526dff,#896fe9 55%,#ed78b5);color:white;display:flex;justify-content:space-between;align-items:center;gap:25px;box-shadow:0 20px 45px #806ce833}.cta h2{font-size:clamp(29px,4vw,43px);margin:8px 0}.cta p{margin:0;color:#f1edff}.cta .btn{background:white;color:#5a61c9;white-space:nowrap}
+.contactgrid{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:start}.contactcopy h2{font-size:42px;margin:12px 0}.contactcopy p{color:var(--muted)}.contactcard{background:white;padding:26px;border:1px solid #e9edfa;border-radius:22px;box-shadow:var(--shadow)}.field{margin-bottom:15px}.field label{display:block;font-size:13px;font-weight:700;color:#596481;margin-bottom:7px}.field input,.field textarea,.field select{width:100%;padding:13px 14px;border:1px solid #e3e8f5;border-radius:11px;background:#fbfcff;color:var(--ink);outline:none}.field input:focus,.field textarea:focus,.field select:focus{border-color:#7789ff;box-shadow:0 0 0 3px #7789ff1a}.field textarea{min-height:115px;resize:vertical}.note{font-size:12px;color:#8892aa;margin:12px 0 0}.status{font-size:13px;color:#a36a17;margin-top:10px}.footer{background:#172144;color:#dce4ff;padding:31px 0;font-size:13px}.footerin{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.footer small{color:#aeb9dd}.reveal{opacity:0;transform:translateY(17px);transition:.7s}.reveal.show{opacity:1;transform:none}
+@media(max-width:850px){.hero{grid-template-columns:1fr}.art{min-height:400px}.grid{grid-template-columns:repeat(2,1fr)}.workgrid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:repeat(2,1fr)}.contactgrid{grid-template-columns:1fr}.cta{align-items:flex-start;flex-direction:column}}
+@media(max-width:600px){.wrap{width:calc(100% - 30px)}.nav{height:66px}.links{display:none;position:absolute;top:66px;left:0;right:0;background:white;padding:18px 22px;flex-direction:column;align-items:flex-start;gap:17px;border-bottom:1px solid var(--line)}.links.open{display:flex}.navbtn{display:none}.menu{display:block}.hero{padding:52px 0 35px;gap:4px}h1{font-size:45px}.lead{font-size:16px}.art{min-height:330px}.artblob{width:260px;height:260px}.browser{padding:10px}.preview{padding:14px}.previewhero{min-height:130px;padding:15px}.previewhero h3{font-size:20px}.float.one{right:0;top:10px}.float.two{left:0;bottom:15px}section{padding:57px 0}.grid,.workgrid,.steps{grid-template-columns:1fr}.projectvisual{height:180px}.cta{padding:28px}.contactcopy h2{font-size:35px}.footerin{flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<div class="topstrip">✨ Turning ambitious ideas into beautiful digital experiences</div>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="logo">LP</span> Launch Pad Web</a>
+<nav class="links" id="navLinks"><a href="#services">Services</a><a href="#work">Our work</a><a href="#process">How it works</a><a href="#contact">Contact</a></nav>
+<a class="navbtn" href="#contact">Start a project ↗</a><button class="menu" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+</div></header>
+<main>
+<section class="wrap hero" id="home">
+<div class="reveal">
+<div class="pill"><span class="spark">✦</span> Your idea deserves a launch</div>
+<h1>Big ideas.<br><span class="gradient">Brighter digital</span><br>experiences.</h1>
+<p class="lead">We create beautiful websites, powerful web apps and smart AI experiences that help your business move forward.</p>
+<div class="actions"><a class="btn primary" href="#contact">Build with us&nbsp; ↗</a><a class="btn secondary" href="#services">Explore what we do</a></div>
+<div class="proof"><span class="proofdot"></span><span><b>Creative design</b> · Clean development · Responsive by default</span></div>
+</div>
+<div class="art reveal">
+<div class="artblob"></div>
+<div class="browser"><div class="browserbar"><i></i><i></i><i></i><span>launchpadweb.site</span></div><div class="preview">
+<div class="previewnav"><div class="previewlogo"><i class="tinylogo"></i> YOUR BRAND</div><span>Home　 About　 Contact</span></div>
+<div class="previewhero"><small>WELCOME TO THE FUTURE</small><h3>Make your next<br>big move.</h3><p>Ideas become experiences here.</p></div>
+<div class="previewcards"><i></i><i></i><i></i></div>
+</div></div>
+<div class="float one"><b>✦</b> Fresh ideas, made real</div><div class="float two"><b>↗</b> Design that feels alive</div>
+</div>
+</section>
+<section class="services" id="services"><div class="wrap">
+<div class="sectionhead reveal"><div class="kicker">What we create</div><h2>Your digital growth toolkit.</h2><p>Thoughtful design and useful technology, brought together to make your next project stand out.</p></div>
+<div class="grid">
+<article class="service reveal"><div class="ico c1">✦</div><h3>Website Development</h3><p>Beautiful, responsive websites that introduce your brand and turn visitors into customers.</p></article>
+<article class="service reveal"><div class="ico c2">▦</div><h3>Web Applications</h3><p>Custom dashboards, portals and online tools made for the way you work.</p></article>
+<article class="service reveal"><div class="ico c3">◈</div><h3>UI/UX & Branding</h3><p>Memorable visual identities and easy-to-use interfaces your visitors will enjoy.</p></article>
+<article class="service reveal"><div class="ico c4">⌘</div><h3>AI Integrations</h3><p>Practical AI features and automations that make digital products more helpful.</p></article>
+<article class="service reveal"><div class="ico c5">↗</div><h3>SEO & Performance</h3><p>A strong technical foundation focused on speed, accessibility and search readiness.</p></article>
+<article class="service reveal"><div class="ico c6">♡</div><h3>Care & Support</h3><p>Updates, improvements and ongoing help as your website or product grows.</p></article>
+</div></div></section>
+<section id="work"><div class="wrap">
+<div class="sectionhead reveal"><div class="kicker">A glimpse of what's possible</div><h2>Made to look good. Built to work.</h2><p>Illustrative concepts that show the kind of digital products we can design and develop.</p></div>
+<div class="workgrid">
+<article class="project reveal"><div class="projectvisual v1"><div class="window"><div class="wline"></div><div class="wtiles"><i></i><i></i><i></i></div></div></div><div class="projectbody"><h3>Business Website</h3><p>A fresh online home for a growing brand, with clear messaging and a polished look.</p><span class="tag">Website</span><span class="tag">Responsive design</span></div></article>
+<article class="project reveal"><div class="projectvisual v2"><div class="window"><div class="wline" style="background:#ef79b6;width:65%"></div><div class="wtiles"><i></i><i></i></div></div></div><div class="projectbody"><h3>Online Store Concept</h3><p>A colourful shopping experience with simple navigation and product highlights.</p><span class="tag">E-commerce concept</span><span class="tag">UI/UX</span></div></article>
+<article class="project reveal"><div class="projectvisual v3"><div class="window"><div class="wline" style="background:#31bcae;width:55%"></div><div class="wtiles"><i></i><i></i><i></i></div></div></div><div class="projectbody"><h3>AI & Learning Dashboard</h3><p>A friendly interface for smart tools, learning journeys and progress tracking.</p><span class="tag">Web app concept</span><span class="tag">AI experience</span></div></article>
+</div></div></section>
+<section class="process" id="process"><div class="wrap">
+<div class="sectionhead reveal"><div class="kicker">Simple, collaborative process</div><h2>From first thought to launch day.</h2><p>Clear steps keep your project organised and moving in the right direction.</p></div>
+<div class="steps">
+<article class="step reveal"><div class="num">01</div><h3>Discover</h3><p>Understand your goals, audience and the problem to solve.</p></article>
+<article class="step reveal"><div class="num">02</div><h3>Plan & design</h3><p>Map the pages, features and visual style before development.</p></article>
+<article class="step reveal"><div class="num">03</div><h3>Build & test</h3><p>Create the experience and check it on mobile and desktop.</p></article>
+<article class="step reveal"><div class="num">04</div><h3>Launch</h3><p>Prepare the release and hand over the project clearly.</p></article>
+</div></div></section>
+<section class="wrap"><div class="cta reveal"><div><div class="kicker" style="color:#fff2b9">Your next chapter starts here</div><h2>Ready to bring your idea to life?</h2><p>Tell us what you're planning. Let's find the right first step.</p></div><a class="btn" href="#contact">Let's talk ↗</a></div></section>
+<section id="contact"><div class="wrap contactgrid">
+<div class="contactcopy reveal"><div class="kicker">Let's connect</div><h2>Have a project in mind?</h2><p>Share your idea, your goals or even just a rough plan. We can start with a conversation.</p><p>✉️ Replace this line with your official business email before publishing.</p></div>
+<form class="contactcard reveal" id="contactForm">
+<div class="field"><label for="name">Your name</label><input id="name" name="name" placeholder="Enter your name" required></div>
+<div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required></div>
+<div class="field"><label for="service">What are you looking for?</label><select id="service" name="service"><option>Website development</option><option>Web application</option><option>UI/UX and branding</option><option>AI integration</option><option>Other</option></select></div>
+<div class="field"><label for="message">Tell us about your idea</label><textarea id="message" name="message" placeholder="A few details about your project..." required></textarea></div>
+<button class="btn primary" type="submit">Prepare enquiry ↗</button>
+<p class="note">Demo form only: no information is sent or stored. Connect a secure backend or approved form service before publishing.</p><p class="status" id="formStatus" role="status"></p>
+</form>
+</div></section>
+</main>
+<footer class="footer"><div class="wrap footerin"><span>© <span id="year"></span> Launch Pad Web. All rights reserved.</span><small>Good ideas deserve great digital experiences. ✦</small></div></footer>
+<script>
+const menuBtn=document.getElementById('menuBtn'),navLinks=document.getElementById('navLinks');
+menuBtn.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));menuBtn.textContent=open?'×':'☰';});
+navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navLinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='☰';}));
+document.getElementById('year').textContent=new Date().getFullYear();
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('show');observer.unobserve(entry.target);}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('formStatus').textContent='Demo only: your enquiry has not been sent. Connect a backend to receive messages.';});
+</script>
+</body></html>
